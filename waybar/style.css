@@ -1,0 +1,23 @@
+* {
+  font-family: JetBrainsMono, monospace;
+  font-size: 13px;
+}
+
+window#waybar {
+  background-color: #080808;
+  color: #CEDAEB;
+}
+
+#workspaces button {
+  padding: 5px;
+  color: #CEDAEB;
+}
+
+#workspaces button.active {
+  background-color: #9EA0D3;
+  color: #CEDAEB;
+}
+
+#clock, #battery, #network, #cpu, #memory {
+  padding: 0 10px;
+}

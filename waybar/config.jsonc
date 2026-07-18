@@ -1,0 +1,67 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 32,
+
+  "modules-left": ["hyprland/workspaces", "mpris"],
+  "modules-center": ["clock"],
+  "modules-right": ["backlight", "pulseaudio", "network", "battery", "cpu", "temperature",  "memory"],
+
+  "hyprland/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true
+  },
+
+  "clock": {
+    "format": "{:%A %H:%M %d/%m}",
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+
+  "network": {
+    "format-wifi": "   {signalStrength}%",
+    "format-ethernet": " 󰈀  Connected",
+    "format-disconnected": "   Offline"
+  },
+
+  "battery": {
+    "format": " {capacity}% {time} 󱐌 {power}w",
+    "format-full": "  {capacity}%",
+    "format-time": "{H}:{M}"
+  },
+
+  "cpu": {
+    "format": "  {usage}%"
+  },
+
+  "memory": {
+    "format": "  {used}GB"
+  },
+
+  "tray": {
+    "spacing": 10
+  },
+  "pulseaudio": {
+	"format": "    {volume}%",
+	"scroll-step": 1,
+	"on-click": "pavucontrol"
+  },
+  "temperature": {
+	"format": " {temperatureC}c"
+  },
+  "backlight": {
+	"device": "intel_backlight",
+	"format": " {percent}%"
+  },
+  "mpris": {
+	"format": "{player_icon} {title}",
+	"format-paused": "{status_icon} <i>{dynamic}</i>",
+	"player-icons": {
+		"default": "▶",
+		"mpv": "🎵"
+	},
+	"status-icons": {
+		"paused": "⏸"
+	}
+	// "ignored-players": ["firefox"]
+ }
+}
