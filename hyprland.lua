@@ -17,7 +17,16 @@
 -- Create your files separately and then require them like this:
 -- require("myColors")
 
-
+hl.config({
+    xwayland = {
+        force_zero_scaling = true
+    }
+})
+hl.config({
+    misc = {
+        vrr = 0
+    }
+})
 ------------------
 ---- MONITORS ----
 ------------------
@@ -64,7 +73,6 @@ end)
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
-
 
 -----------------------
 ----- PERMISSIONS -----
@@ -212,8 +220,8 @@ hl.config({
 
 hl.config({
     misc = {
-        force_default_wallpaper = -1,    -- Set to 0 or 1 to disable the anime mascot wallpapers
-        disable_hyprland_logo   = false, -- If true disables the random hyprland logo / anime girl background. :(
+        force_default_wallpaper = 0,    -- Set to 0 or 1 to disable the anime mascot wallpapers
+        disable_hyprland_logo   = true, -- If true disables the random hyprland logo / anime girl background. :(
     },
 })
 
@@ -272,13 +280,14 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("firefox"))
 hl.bind("CTRL + SPACE", hl.dsp.exec_cmd("hyprlauncher"))
-hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("/usr/bin/onlyoffice-desktopeditors"))
+hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("libreoffice"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("firefox https://app.notion.com"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("firefox https://gmail.com"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("hyprshot -z -m region -o /home/laptop/Screenshots"))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("hyprshot -z -m window -o /home/laptop/Screenshots"))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("g4music"))
 hl.bind(mainMod .. " + SHIFT + F ", hl.dsp.window.fullscreen("maximised", "toggle"))
+
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
